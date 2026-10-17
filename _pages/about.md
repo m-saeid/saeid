@@ -58,7 +58,7 @@ redirect_from:
 
 I am a researcher in efficient 3D deep learning and geometric AI for robotic perception, with interests in point cloud understanding, geometric representation learning, and resource-efficient deployment on edge devices.
 
-My recent work has resulted in **first-author** publications at **ICRA 2026** and **IEEE IV 2026 (Oral)**, with ongoing research under review at **NeurIPS 2026**.
+My recent work has resulted in **first-author** publications at **NeurIPS 2026**, **ICRA 2026** and **IEEE IV 2026 (Oral)**.
 
 <hr class="section-divider">
 
