@@ -79,10 +79,10 @@ Optimizing deep learning models for real-time inference, memory efficiency, and 
 <hr class="section-divider">
 
 ## Publications {#publications}
+- **Relational Feature Distillation (NeurIPS 2026)** — Relational distillation for efficient 3D point cloud segmentation
 - **SLNet (ICRA 2026)** — Super-lightweight geometry-adaptive network for efficient 3D point cloud recognition
 - **NPNet (IEEE IV 2026, Oral)** — Non-parametric 3D learning with adaptive Gaussian–Fourier encoding
 - **ModelNet-R / Point-SkipNet (IPRIA 2025, Oral)** — Dataset refinement and efficient graph-based architecture
-- **Relational Feature Distillation (NeurIPS 2026, Under Review)** — Relational distillation for efficient 3D point cloud segmentation
 - **AniGeo (In Preparation)** — Adaptive anisotropic geometric embeddings for efficient 3D recognition
 
 <hr class="section-divider">
